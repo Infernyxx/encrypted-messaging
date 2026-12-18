@@ -1,1 +1,1 @@
-ruinprint("Hello World")
+print("Hello World")
